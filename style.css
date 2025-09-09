@@ -1,0 +1,11 @@
+/* style.css */
+
+/* Use system font stack (fast & clean) */
+body {
+  font-family: system-ui, sans-serif;
+}
+
+/* Example: custom hover effect for links */
+a:hover {
+  transition: color 0.2s ease-in-out;
+}
